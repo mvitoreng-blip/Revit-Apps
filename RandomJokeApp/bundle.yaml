@@ -1,0 +1,13 @@
+metadata:
+  name: Random Joke Generator
+  description: Gerador de piadas aleatórias usando API externa
+  author: mvitoreng-blip
+  version: 1.0.0
+  image: icon.png
+
+commands:
+  - name: Get Random Joke
+    description: Obtém uma piada aleatória de uma API externa
+    script: Get Random Joke/script.py
+    icon: icon.png
+    tooltip: Clique para obter uma piada aleatória
